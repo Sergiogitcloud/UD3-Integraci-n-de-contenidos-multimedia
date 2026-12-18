@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Efectos (SoundPool)"
+            android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+        <!-- Nivel 1: tres botones grandes (96 dp > 80 dp) -->
+        <Button
+            android:id="@+id/btnCampana"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_marginTop="12dp"
+            android:text="🔔  Campana"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/btnTambor"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_marginTop="12dp"
+            android:text="🥁  Tambor"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/btnLaser"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_marginTop="12dp"
+            android:text="⚡  Láser"
+            android:textSize="22sp" />
+
+        <!-- Reto: velocidad 0,5x – 2,0x -->
+        <TextView
+            android:id="@+id/txtVelocidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Velocidad de efectos: 1,0x" />
+
+        <SeekBar
+            android:id="@+id/seekVelocidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="15"
+            android:progress="5" />
+
+        <!-- Reto: interruptor Silencio -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchSilencio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Silencio" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Música de fondo (MediaPlayer)"
+            android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+        <!-- Nivel 2: Play/Pausa de la música en bucle -->
+        <Button
+            android:id="@+id/btnMusica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="▶  Play música" />
+
+        <!-- Nivel 2: volumen 0–100 con porcentaje -->
+        <TextView
+            android:id="@+id/txtVolumen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Volumen música: 50 %" />
+
+        <SeekBar
+            android:id="@+id/seekVolumen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50" />
+
+    </LinearLayout>
+</ScrollView>

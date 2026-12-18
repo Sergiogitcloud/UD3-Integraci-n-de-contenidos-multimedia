@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.000
+Hola, este es el vídeo de prueba de la UD3.
+
+00:00:04.500 --> 00:00:08.000
+Los subtítulos vienen de un archivo VTT.
+
+00:00:08.500 --> 00:00:12.000
+Se cargan con SubtitleConfiguration de Media3.
+
+00:00:12.500 --> 00:00:16.000
+Gira la pantalla: la posición se conserva.
+
+00:00:16.500 --> 00:00:19.800
+Fin del vídeo. ¡Gracias!

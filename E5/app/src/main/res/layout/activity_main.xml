@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Nivel 1: selector de fotos del sistema -->
+        <Button
+            android:id="@+id/btnElegir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🖼  Elegir foto" />
+
+        <ImageView
+            android:id="@+id/imgFoto"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="12dp"
+            android:background="#22000000"
+            android:contentDescription="Foto editada"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/txtInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Ninguna foto cargada" />
+
+        <!-- Nivel 1: escala de grises -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchGris"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Escala de grises" />
+
+        <!-- Nivel 2: brillo y contraste -->
+        <TextView
+            android:id="@+id/txtBrillo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Brillo: 0" />
+
+        <SeekBar
+            android:id="@+id/seekBrillo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:progress="100" />
+
+        <TextView
+            android:id="@+id/txtContraste"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Contraste: 1.00" />
+
+        <SeekBar
+            android:id="@+id/seekContraste"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="200"
+            android:progress="100" />
+
+        <!-- Nivel 2: rotar -->
+        <Button
+            android:id="@+id/btnRotar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="⟳  Rotar 90°" />
+
+        <!-- Reto: exportación -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Exportación"
+            android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+        <TextView
+            android:id="@+id/txtCalidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Calidad: 80" />
+
+        <SeekBar
+            android:id="@+id/seekCalidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="80" />
+
+        <Button
+            android:id="@+id/btnComparar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Comparar JPEG / PNG / WebP" />
+
+        <TextView
+            android:id="@+id/txtTabla"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="monospace"
+            android:text="" />
+
+        <RadioGroup
+            android:id="@+id/grupoFormato"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbJpeg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="JPEG" />
+
+            <RadioButton
+                android:id="@+id/rbPng"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PNG" />
+
+            <RadioButton
+                android:id="@+id/rbWebp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WebP" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="💾  Guardar en galería (Pictures/UD3)" />
+    </LinearLayout>
+</ScrollView>

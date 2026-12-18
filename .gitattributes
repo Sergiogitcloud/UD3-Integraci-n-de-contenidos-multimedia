@@ -1,0 +1,2 @@
+# Los scripts de Gradle (.kts) no cuentan en las estadísticas de lenguaje de GitHub
+*.kts linguist-detectable=false

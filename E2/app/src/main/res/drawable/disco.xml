@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Disco de vinilo: fondo negro, surcos, etiqueta roja con una marca para que se note el giro -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <path
+        android:fillColor="#FF151515"
+        android:pathData="M100,0a100,100 0,1 1,0 200a100,100 0,1 1,0 -200z" />
+    <path
+        android:strokeColor="#FF333333"
+        android:strokeWidth="1.5"
+        android:pathData="M100,10a90,90 0,1 1,0 180a90,90 0,1 1,0 -180z M100,22a78,78 0,1 1,0 156a78,78 0,1 1,0 -156z M100,34a66,66 0,1 1,0 132a66,66 0,1 1,0 -132z M100,46a54,54 0,1 1,0 108a54,54 0,1 1,0 -108z" />
+    <path
+        android:fillColor="#FFD32F2F"
+        android:pathData="M100,60a40,40 0,1 1,0 80a40,40 0,1 1,0 -80z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M96,64h8v22h-8z" />
+    <path
+        android:fillColor="#FFFAFAFA"
+        android:pathData="M100,94a6,6 0,1 1,0 12a6,6 0,1 1,0 -12z" />
+</vector>
